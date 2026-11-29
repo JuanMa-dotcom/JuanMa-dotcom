@@ -3,22 +3,21 @@
 <pre>
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
-║        J U A N   M A N U E L   V A L D E Z              ║
+║        J U A N   M A N U E L   V A L D E Z               ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 </pre>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student+%F0%9F%8E%93;Software+Developer+%F0%9F%92%BB;Data+Enthusiast+%F0%9F%93%8A;Problem+Solver+%E2%9A%99%EF%B8%8F;Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student+%F0%9F%8E%93;Software+Developer+%F0%9F%92%BB;Backend+%26+Databases+%F0%9F%97%84%EF%B8%8F;Problem+Solver+%E2%9A%99%EF%B8%8F" alt="Typing SVG" />
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-manuel-valdez-l%C3%B3pez-15563033a/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/_juanma_vl/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juan.valdez4064@alumnos.udg.mx)
+
 <br/>
 
-<img src="https://github.com/JuanMa-dotcom/JuanMa-dotcom/blob/output/github-snake-dark.svg" alt="Snake animation"/>
-
-</div>
+<img src="https://raw.githubusercontent.com/JuanMa-dotcom/JuanMa-dotcom/output/github-snake-dark.svg" alt="Snake animation"/>
 
 </div>
 
@@ -26,20 +25,12 @@
 
 ## ◈ About Me
 
-<div align="center">
-
-| | |
-|---|---|
-| 🎓 | Computer Engineering Student |
-| 📍 | México 🇲🇽 |
-| 💻 | Passionate about Software Development |
-| 📊 | Interested in Data Analysis |
-| ⚙️ | Love solving complex problems |
-| 🚀 | Always learning new technologies |
-| 💬 | Languages: Python, Java, C, C++ |
-| ✨ | *"Code, learn, improve, repeat."* |
-
-</div>
+- 🎓 Computer Engineering student at **Universidad de Guadalajara**
+- 📍 Jalisco, México 🇲🇽
+- 💻 Focused on software development, backend and databases
+- 🌐 Learning networking with **Cisco Networking Academy**
+- 🔭 Currently working on: an HC12 assembler in Python and web apps with PHP & MySQL
+- 📫 Reach me: **juan.valdez4064@alumnos.udg.mx**
 
 <br/>
 
@@ -47,28 +38,56 @@
 
 <div align="center">
 
-<br/>
+**Languages**
 
-[![My Skills](https://skillicons.dev/icons?i=c,cpp,python,java,mysql,docker&theme=dark)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=c,cpp,java,python,php,html,css&theme=dark)](https://skillicons.dev)
 
-<br/>
+**Databases & Frameworks**
 
-[![My Skills](https://skillicons.dev/icons?i=vscode,git&theme=dark)](https://skillicons.dev)
+[![DB](https://skillicons.dev/icons?i=mysql,bootstrap,docker&theme=dark)](https://skillicons.dev)
+
+**Tools**
+
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode&theme=dark)](https://skillicons.dev)
 ![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-<br/>
+![Cisco Packet Tracer](https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
 </div>
+
+<br/>
 
 ## ◈ Featured Projects
 
 <table align="center">
   <tr>
     <td width="50%">
-      <h3 align="center">⚡ Sorting Algorithms</h3>
+      <h3 align="center"><a href="https://github.com/JuanMa-dotcom/Challenge-">🎮 GameVault</a></h3>
       <p align="center">
-        Implementation of sorting algorithms in <strong>Java</strong> with performance analysis and complexity comparison.
+        Full CRUD web app to manage a video game library, built with <strong>PHP</strong>, <strong>MySQL</strong> and <strong>Bootstrap 5</strong>.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center"><a href="https://github.com/Joaco75/PBN.2026B.G03">🔧 HC12 Assembler</a></h3>
+      <p align="center">
+        Team project: assembler for the <strong>Motorola HC12</strong> that parses source code, detects addressing modes and builds the symbol table.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Low_Level-Assembly-00D9FF?style=flat-square"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3 align="center"><a href="https://github.com/JuanMa-dotcom/NOMBRE-DEL-REPO">⚡ Sorting Algorithms</a></h3>
+      <p align="center">
+        Sorting algorithms in <strong>Java</strong> with performance analysis and complexity comparison.
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
@@ -76,9 +95,9 @@
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">📐 Numerical Methods</h3>
+      <h3 align="center"><a href="https://github.com/JuanMa-dotcom/NOMBRE-DEL-REPO">📐 Numerical Methods</a></h3>
       <p align="center">
-        Implementation of numerical analysis methods for root finding and convergence visualization.
+        Numerical analysis methods for root finding with convergence visualization.
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -86,35 +105,12 @@
       </p>
     </td>
   </tr>
-  <tr>
-    <td colspan="2">
-      <h3 align="center">🎰 Finite Automata</h3>
-      <p align="center">
-        Simulation of systems using <strong>Deterministic Finite Automata</strong>. Models states, transitions, and acceptance conditions.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Theory-Automata-00D9FF?style=flat-square"/>
-        <img src="https://img.shields.io/badge/DFA-State_Machine-6C63FF?style=flat-square"/>
-      </p>
-    </td>
-  </tr>
 </table>
-
-## ◈ GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=JuanMa-dotcom&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanMa-dotcom&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9"/>
-</div>
 
 <br/>
 
----
-
----
+## ◈ Most Used Languages
 
 <div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=JuanMa-dotcom&color=00D9FF&style=flat-square&label=Profile+Views)
-
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanMa-dotcom&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9"/>
 </div>
